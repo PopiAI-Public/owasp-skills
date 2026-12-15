@@ -67,8 +67,9 @@ como no verificadas.
 Es una revisión estática hecha por un modelo: puede pasar cosas por alto y dar
 falsos positivos. No sustituye a un pentest ni certifica que un repo sea seguro.
 
-El proyecto está en fase inicial. Las comprobaciones siguen la edición en
-desarrollo de los Proactive Controls, consultada en diciembre de 2026.
+Las severidades todavía no se han contrastado con auditorías de repos reales.
+Las comprobaciones siguen la edición en desarrollo de los Proactive Controls,
+consultada en diciembre de 2026.
 
 ## Licencia
 
