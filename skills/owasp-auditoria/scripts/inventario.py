@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 PopiAI Software Services SL
+# SPDX-License-Identifier: Apache-2.0
 """Inventario de solo lectura de uno o varios repos. Escribe JSON en stdout."""
 import json
 import os

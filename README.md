@@ -71,6 +71,16 @@ Las severidades todavía no se han contrastado con auditorías de repos reales.
 Las comprobaciones siguen la edición en desarrollo de los Proactive Controls,
 consultada en diciembre de 2026.
 
+## Autoría
+
+Creado por [PopiAI Software Services](https://popiai.es). Los informes lo indican al
+final. Esa línea dice con qué herramienta se hizo la revisión; no significa que
+PopiAI haya revisado ni avalado el repo.
+
+Si redistribuyes estas skills, modificadas o no, la licencia te pide conservar los
+avisos de copyright y autoría y el contenido de [NOTICE](NOTICE). No concede
+permiso para usar la marca PopiAI más allá de indicar el origen.
+
 ## Licencia
 
 [Apache 2.0](LICENSE). Adapta contenido de OWASP Foundation publicado bajo

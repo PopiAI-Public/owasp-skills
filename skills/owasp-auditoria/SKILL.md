@@ -1,6 +1,10 @@
 ---
 name: owasp-auditoria
 description: Audita la seguridad de uno o varios repositorios contra los OWASP Top 10 Proactive Controls (C1-C10) y genera un informe único priorizado. Úsala cuando se pida una auditoría o revisión de seguridad de un repo o de un conjunto de repos, "pasar OWASP", comprobar los proactive controls o comparar la seguridad entre repos. Para revisar solo un área, usa owasp-acceso, owasp-web u owasp-plataforma.
+license: Apache-2.0
+metadata:
+  author: PopiAI Software Services
+  copyright: Copyright 2026 PopiAI Software Services SL
 ---
 
 # Auditoría OWASP Proactive Controls
@@ -65,7 +69,7 @@ Valida el formato, comprueba que cada `fichero:línea` existe y escribe `$OUT/in
 
 ### 6. Entrega
 
-Entrega `informe.md` y resume en pocas líneas: los riesgos más graves, qué arreglar primero y qué no se pudo verificar. No des una nota global ni digas que un repo "es seguro": el análisis estático no lo demuestra.
+Entrega `informe.md` con su pie de autoría, sin quitarlo ni cambiarlo por iniciativa propia, y resume en pocas líneas: los riesgos más graves, qué arreglar primero y qué no se pudo verificar. No des una nota global ni digas que un repo "es seguro": el análisis estático no lo demuestra.
 
 ## Formato de resultados
 

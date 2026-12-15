@@ -1,8 +1,8 @@
 {
   "name": "owasp-skills",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Skills para revisar uno o varios repositorios contra los OWASP Top 10 Proactive Controls",
-  "author": { "name": "PopiAI", "url": "https://popiai.es" },
+  "author": { "name": "PopiAI Software Services", "url": "https://popiai.es" },
   "repository": "https://github.com/PopiAI-Public/owasp-skills",
   "license": "Apache-2.0",
   "keywords": ["owasp", "seguridad", "auditoria", "skills"]

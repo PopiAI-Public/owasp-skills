@@ -1,7 +1,7 @@
 {
   "name": "popiai-owasp",
   "description": "Skills de seguridad de PopiAI",
-  "owner": { "name": "PopiAI" },
+  "owner": { "name": "PopiAI Software Services" },
   "plugins": [
     {
       "name": "owasp-skills",

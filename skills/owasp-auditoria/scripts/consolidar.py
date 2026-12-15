@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 PopiAI Software Services SL
+# SPDX-License-Identifier: Apache-2.0
 """Valida los resultados de las áreas y escribe informe.md.
 
 Uso: consolidar.py <directorio>   (con inventario.json y <repo>/<area>.json)
@@ -193,7 +195,9 @@ def main():
         n = r["nombre"]
         h = ", ".join(dict.fromkeys(herramientas[n])) or "ningún escáner, solo lectura del código"
         L.append(f"- **{n}:** {h}" + (". Historial de git parcial" if r.get("historial_parcial") else ""))
-    L += ["", "Basado en [OWASP Top 10 Proactive Controls](https://top10proactive.owasp.org/the-top-10/), "
+    L += ["", "---", "", "Revisión hecha con [owasp-skills](https://github.com/PopiAI-Public/owasp-sk"
+          "ills), una skill de [PopiAI Software Services](https://popiai.es).",
+          "", "Basado en [OWASP Top 10 Proactive Controls](https://top10proactive.owasp.org/the-top-10/), "
           "© OWASP Foundation, CC BY 4.0, adaptado."]
     (out / "informe.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print(f"{out / 'informe.md'}: {len(hallazgos)} hallazgos en {len(datos)} repos")
