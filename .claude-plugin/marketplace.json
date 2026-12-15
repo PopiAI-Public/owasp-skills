@@ -1,0 +1,12 @@
+{
+  "name": "popiai-owasp",
+  "description": "Skills de seguridad de PopiAI",
+  "owner": { "name": "PopiAI" },
+  "plugins": [
+    {
+      "name": "owasp-skills",
+      "source": "./",
+      "description": "Revisa uno o varios repositorios contra los OWASP Top 10 Proactive Controls"
+    }
+  ]
+}

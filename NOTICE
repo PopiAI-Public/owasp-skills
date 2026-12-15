@@ -1,0 +1,11 @@
+owasp-skills
+Copyright 2026 PopiAI Software Services SL
+
+Las comprobaciones adaptan los OWASP Top 10 Proactive Controls
+(https://top10proactive.owasp.org/the-top-10/), © OWASP Foundation,
+publicados bajo CC BY 4.0 (https://creativecommons.org/licenses/by/4.0).
+Se han resumido, traducido y concretado en comprobaciones sobre código.
+Las severidades y el formato de resultados no proceden de OWASP.
+
+OWASP es una marca registrada de OWASP Foundation, Inc. Este proyecto no está
+afiliado a OWASP ni cuenta con su respaldo.
